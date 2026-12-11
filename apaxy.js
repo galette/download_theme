@@ -107,3 +107,9 @@ if (uri.substring(uri.length-1) != '/'){
             a.href =  uri + '/' + a.getAttribute('href',2);
         }
 }
+
+// the nightly notice is about the archives of the root listing only
+var nightly = document.getElementById('nightly');
+if (nightly !== null && !/^\/download\/?$/.test(window.location.pathname)) {
+        nightly.hidden = true;
+}
