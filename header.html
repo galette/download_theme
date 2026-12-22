@@ -29,23 +29,20 @@
     <main id="content" tabindex="-1">
         <nav class="path" id="path" aria-label="Breadcrumb" hidden="hidden"><ol></ol></nav>
         <h1 id="title">Downloads</h1>
-        <p class="notice">
-            Looking for an archive to install? See the <a href="/site/releases/">releases of Galette</a>
-            and the <a href="/site/plugin-releases/">releases of its plugins</a>, by version of Galette.
-        </p>
-        <div class="notice" id="notice">
+        <div class="notice">
             <p>
-                Galette releases from 1.3.6 on are published on
-                <a href="https://github.com/galette/galette/releases">GitHub</a> and are not listed below:
-                <code>/download/galette-X.Y.Z.tar.bz2</code> leads to them all the same.
-                Verify an archive with <code>gh attestation verify galette-X.Y.Z.tar.bz2 --repo galette/galette</code>.
+                Looking for an archive to install? See the <a href="/site/releases/">releases of Galette</a>
+                and the <a href="/site/plugin-releases/">releases of its plugins</a>, by version of Galette.
             </p>
             <p>
-                Nightly build of Galette, from its <code>develop</code> branch and not meant for production use:
-                <a href="/download/galette-dev.tar.bz2">galette-dev.tar.bz2</a>.
-                All nightly builds, plugins included, are listed on <a href="https://galette.github.io/nightly/">galette.github.io/nightly</a>.
+                To test what is coming, but not in production, there are <a href="https://galette.github.io/nightly/">nightly builds</a>
+                of Galette and its plugins.
             </p>
         </div>
+        <p class="notice" id="notice">
+            Galette releases from 1.3.6 on are published on
+            <a href="https://github.com/galette/galette/releases">GitHub</a> and are not listed below.
+        </p>
         <div class="filter" id="filter" hidden="hidden">
             <label>Filter by name <input type="search" autocomplete="off" /></label>
             <p role="status"></p>
